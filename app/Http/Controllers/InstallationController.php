@@ -1,0 +1,11 @@
+<?php
+namespace App\Http\Controllers;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\{DB,Gate};
+class InstallationController extends Controller {
+ public function index(){Gate::authorize('installations.index');return view('installations.index',['installations'=>DB::table('installations')->join('products','products.id','=','installations.product_id')->select('installations.id','installations.name','installations.is_active','products.name as product')->orderBy('installations.id','desc')->paginate(25),'products'=>DB::table('products')->orderBy('name')->get(['id','name'])]);}
+ public function store(Request $r){Gate::authorize('installations.store');$data=$r->validate(['name'=>'required|string|max:255','product_id'=>'required|integer|exists:products,id']);$token=bin2hex(random_bytes(32));DB::table('installations')->insert($data+['token_hash'=>hash('sha256',$token),'created_at'=>now(),'updated_at'=>now()]);return response()->view('installations.token',['token'=>$token])->header('Cache-Control','no-store');}
+ public function rotate(int $id){Gate::authorize('installations.update');$token=bin2hex(random_bytes(32));abort_unless(DB::table('installations')->where('id',$id)->update(['token_hash'=>hash('sha256',$token),'updated_at'=>now()]),404);return response()->view('installations.token',['token'=>$token])->header('Cache-Control','no-store');}
+ public function status(Request $r,int $id){Gate::authorize('installations.update');$data=$r->validate(['is_active'=>'required|boolean']);$q=DB::table('installations')->where('id',$id);abort_unless($q->exists(),404);$q->update(['is_active'=>$data['is_active'],'updated_at'=>now()]);return redirect()->route('installations.index');}
+ public function unanswered(){Gate::authorize('unanswered.index');return view('installations.unanswered',['messages'=>DB::table('conversation_messages')->join('conversations','conversations.id','=','conversation_messages.conversation_id')->join('installations','installations.id','=','conversations.installation_id')->whereIn('conversation_messages.status',['uncertain','unanswered'])->select('conversation_messages.question','conversation_messages.status','conversation_messages.created_at','installations.name')->orderByDesc('conversation_messages.created_at')->paginate(25)]);}
+}

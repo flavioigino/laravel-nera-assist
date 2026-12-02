@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ config('app.name', 'nera assist') }}</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --disp: 'Outfit',sans-serif; --text: 'Manrope',sans-serif; --mono: 'JetBrains Mono',monospace; --bs-body-font-family: var(--text); --bs-font-monospace: var(--mono); --bs-link-color: #003d31; --bs-link-hover-color: #005747; }
+h1,h2,h3,h4,h5,h6,.nera-brand {font-family:var(--disp)}
+code,pre,kbd,samp {font-family:var(--mono)}
+</style>
+</head><body class="container-fluid p-0"><div class="row g-0 min-vh-100"><aside class="col-md-6 d-flex flex-column justify-content-between p-4 p-lg-5 text-white" style="background:#003d31"><div class="d-flex align-items-center gap-2 text-white text-decoration-none fw-bold"><img src="{{ asset('public/images/nera-logo.png') }}" alt="" width="44" height="44"> NERA <b>ASSIST</b></div><div class="my-5 d-none d-md-block"><h2>Conhecimento que conecta.</h2><p>Central de conhecimento e atendimento.</p></div></aside><main class="col-md-6 d-flex align-items-center justify-content-center p-4 p-lg-5"><div class="w-100" style="max-width:440px"><h1>Bem-vindo ao nera assist</h1>@if(Route::has('login')) @auth <a class="btn btn-warning" href="{{ route('dashboard') }}">Acessar painel</a> @else <a class="btn btn-warning" href="{{ route('login') }}">Entrar</a> @if(Route::has('register')) <a class="btn btn-outline-success" href="{{ route('register') }}">Criar conta</a> @endif @endauth @endif</div></main></div><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script></body></html>

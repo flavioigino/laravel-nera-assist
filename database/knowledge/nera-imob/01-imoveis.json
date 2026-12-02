@@ -1,0 +1,730 @@
+{
+ "module": "Imóveis",
+ "description": "Imóveis, fotos, consulta e permissões. Fonte: código do Nera Imob (ImovelController, views admin/imoveis, ImovelBusca).",
+ "categories": [
+  {
+   "name": "Cadastro de imóveis",
+   "articles": [
+    {
+     "title": "Como cadastrar um imóvel",
+     "answer": "Para cadastrar um imóvel, siga os passos abaixo.\n1. No menu lateral, acesse Imóveis e clique em Novo imóvel.\n2. Em \"Responsáveis pelo imóvel\", selecione o proprietário e o corretor responsável.\n3. Em \"Dados principais\", informe tipo, status, finalidade, situação, padrão e título do imóvel.\n4. Em \"Localização\", selecione estado, cidade e bairro e complete CEP, endereço e número.\n5. Em \"Negociação e valores\", informe os valores de venda, aluguel, metro quadrado, IPTU e condomínio.\n6. Preencha a descrição, os detalhes e as características do imóvel.\n7. Se o imóvel for de condomínio, selecione o condomínio e informe bloco e unidade.\n8. Adicione o vídeo e as fotos do imóvel, se houver.\n9. Revise as informações e clique em Cadastrar imóvel.\nRequisitos\nO cadastro de imóveis é exclusivo do administrador e exige o módulo Imóveis habilitado no plano.\nO proprietário (cadastrado em Pessoas), a cidade e o bairro precisam existir antes do imóvel.\nRegras e validações\nSão obrigatórios: proprietário, corretor responsável, tipo, título, status, finalidade, situação, estado, cidade e bairro.\nO bairro precisa pertencer à cidade escolhida.\nValores e quantidades não podem ser negativos.\nBoas práticas\nAo salvar, o sistema gera a referência do imóvel automaticamente.",
+     "questions": [
+      "Como cadastrar um imóvel?",
+      "Como criar um novo imóvel no sistema?",
+      "Onde cadastro um imóvel para venda ou aluguel?",
+      "Como adicionar um imóvel novo?",
+      "Como registrar um imóvel no Nera Imob?",
+      "Qual o passo a passo para cadastrar um imóvel?",
+      "Quais campos são obrigatórios no cadastro de imóvel?",
+      "Onde fica o botão Novo imóvel?",
+      "Quero colocar uma casa para vender, por onde começo?",
+      "Preciso cadastrar um apartamento para alugar, como faço?"
+     ],
+     "keywords": [
+      "cadastrar imóvel",
+      "novo imóvel",
+      "cadastro de imóvel",
+      "criar imóvel",
+      "adicionar imóvel",
+      "registrar imóvel",
+      "imóveis",
+      "proprietário",
+      "corretor responsável"
+     ],
+     "tags": [
+      "Imóveis",
+      "Cadastro",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Qual a ordem para cadastrar um imóvel pela primeira vez",
+     "answer": "Para cadastrar o primeiro imóvel, siga os passos abaixo.\n1. Cadastre a cidade em Cidades.\n2. Cadastre o bairro em Bairros, vinculado à cidade.\n3. Se o imóvel for de condomínio, cadastre o condomínio em Condomínios, vinculado à cidade e ao bairro.\n4. Cadastre o proprietário em Pessoas.\n5. Cadastre o imóvel em Imóveis, escolhendo proprietário, cidade, bairro e condomínio.\nRegras e validações\nO imóvel só aceita um bairro que pertença à cidade escolhida.\nO condomínio do imóvel precisa ser da mesma cidade e do mesmo bairro.\nPermissões e requisitos\nCidades, bairros e condomínios são cadastrados pelo administrador.\nPessoas podem ser cadastradas pelo administrador e pelo corretor.",
+     "questions": [
+      "Qual a ordem para cadastrar um imóvel pela primeira vez?",
+      "O que preciso cadastrar antes de cadastrar um imóvel?",
+      "Por onde começar a configurar o sistema para cadastrar imóveis?",
+      "Preciso cadastrar cidade e bairro antes do imóvel?",
+      "Qual a sequência de cadastros para ter um imóvel completo?",
+      "O que é necessário ter cadastrado para criar um imóvel?",
+      "Em que ordem cadastro proprietário, cidade, bairro e condomínio?",
+      "Meu primeiro acesso: o que cadastrar primeiro?"
+     ],
+     "keywords": [
+      "ordem de cadastro",
+      "pré-requisitos",
+      "primeiro imóvel",
+      "cidade",
+      "bairro",
+      "condomínio",
+      "proprietário",
+      "dependências"
+     ],
+     "tags": [
+      "Imóveis",
+      "Pré-requisitos",
+      "Primeiros passos"
+     ]
+    },
+    {
+     "title": "Como preencher os dados principais do imóvel",
+     "answer": "Os dados principais descrevem o tipo do imóvel e como ele será negociado.\n1. Em \"Dados principais\", selecione o tipo do imóvel, como Apartamento, Casa ou Terreno.\n2. Selecione o status do imóvel.\n3. Selecione a finalidade: Venda, Aluguel ou Temporada.\n4. Selecione a situação: Disponível, Ocupado, Em construção, Reservado, Lançamento ou Novo.\n5. Se quiser, escolha o padrão: Não informado, Alto, Médio ou Regular.\n6. Digite o título do imóvel, por exemplo \"Casa com piscina no centro\".\n7. Marque se o imóvel está em destaque e se aceita permuta.\nRegras e validações\nTipo, título, status, finalidade e situação são obrigatórios.\nO título aceita até 255 caracteres.\nO padrão é opcional.",
+     "questions": [
+      "Como preencher os dados principais do imóvel?",
+      "O que é a seção Dados principais do imóvel?",
+      "Como escolher o tipo, a finalidade e a situação do imóvel?",
+      "Onde informo o título do imóvel?",
+      "O que colocar no título do imóvel?",
+      "Como informar que o imóvel aceita permuta?",
+      "Qual o limite de caracteres do título do imóvel?",
+      "O campo padrão do imóvel é obrigatório?"
+     ],
+     "keywords": [
+      "dados principais",
+      "tipo de imóvel",
+      "finalidade",
+      "situação",
+      "padrão",
+      "título do imóvel",
+      "permuta"
+     ],
+     "tags": [
+      "Imóveis",
+      "Cadastro",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Quais tipos de imóvel posso cadastrar",
+     "answer": "O campo Tipo de imóvel oferece uma lista fixa de opções.\nTipos disponíveis: Andar corporativo, Apartamento, Apartamento Duplex, Apartamento Garden, Apartamento Triplex, Área, Bangalô, Barracão, Box/Garagem, Casa, Chácara, Cobertura, Conjunto, Edícula, Fazenda, Flat, Galpão, Haras, Hotel, Ilha, Kitnet, Laje, Loft, Loja, Pavilhão, Penthouse, Ponto, Pousada, Prédio, Rancho, Resort, Sala, Salão, Sítio, Sobrado, Studio, Terreno e Village.\nO tipo escolhido define as duas primeiras letras da referência do imóvel.",
+     "questions": [
+      "Quais tipos de imóvel posso cadastrar?",
+      "Quais são as opções do campo Tipo de imóvel?",
+      "Existe tipo kitnet, loft ou studio no cadastro?",
+      "Posso cadastrar terreno, chácara ou sítio?",
+      "Quais tipos de imóvel existem no sistema?",
+      "Dá para cadastrar galpão ou loja comercial?",
+      "Onde vejo a lista de tipos de imóvel?"
+     ],
+     "keywords": [
+      "tipos de imóvel",
+      "apartamento",
+      "casa",
+      "terreno",
+      "kitnet",
+      "loja",
+      "galpão",
+      "sítio"
+     ],
+     "tags": [
+      "Imóveis",
+      "Referência",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Quais são os status do imóvel e o que cada um significa",
+     "answer": "O status define se o imóvel é publicado no site e nos portais imobiliários.\nAtivo: o imóvel aparece no site e é enviado aos portais integrados.\nInativo: o imóvel continua cadastrado, mas não é publicado.\nSuspenso: o imóvel continua cadastrado, mas não é publicado.\nCancelado: o imóvel continua cadastrado, mas não é publicado.\nSomente o status Ativo publica o imóvel. Os demais status mantêm o cadastro sem exibição.\nNa listagem de imóveis, cada status tem uma cor e um contador para filtrar rapidamente.",
+     "questions": [
+      "Quais são os status do imóvel?",
+      "O que significa status ativo, inativo, suspenso e cancelado?",
+      "Qual status deixa o imóvel visível no site?",
+      "Qual a diferença entre imóvel inativo e suspenso?",
+      "O que acontece quando coloco o imóvel como cancelado?",
+      "Como tirar um imóvel do site sem excluir?",
+      "O que muda quando o imóvel fica inativo?",
+      "Para que serve o status do imóvel?"
+     ],
+     "keywords": [
+      "status do imóvel",
+      "ativo",
+      "inativo",
+      "suspenso",
+      "cancelado",
+      "publicado",
+      "visível no site"
+     ],
+     "tags": [
+      "Imóveis",
+      "Status",
+      "Site"
+     ]
+    },
+    {
+     "title": "Quais são as finalidades, situações e padrões do imóvel",
+     "answer": "Estes três campos classificam o imóvel no cadastro.\nFinalidade (obrigatória): Venda, Aluguel ou Temporada.\nSituação (obrigatória): Disponível, Ocupado, Em construção, Reservado, Lançamento ou Novo.\nPadrão (opcional): Não informado, Alto, Médio ou Regular.\nA finalidade define qual valor o site usa como preço: o valor de venda para Venda e o valor de aluguel para Aluguel e Temporada.",
+     "questions": [
+      "Quais são as finalidades do imóvel?",
+      "Quais são as opções de situação do imóvel?",
+      "O que é o campo Padrão do imóvel?",
+      "Como marcar que o imóvel é para aluguel por temporada?",
+      "Qual a diferença entre finalidade e situação?",
+      "Qual valor o site mostra para imóvel de aluguel?",
+      "Posso marcar o imóvel como reservado ou em construção?",
+      "Como indicar que o imóvel é um lançamento?"
+     ],
+     "keywords": [
+      "finalidade",
+      "situação",
+      "padrão",
+      "venda",
+      "aluguel",
+      "temporada",
+      "lançamento",
+      "reservado"
+     ],
+     "tags": [
+      "Imóveis",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Como informar a localização do imóvel",
+     "answer": "A localização usa estado, cidade e bairro cadastrados no sistema.\n1. Em \"Localização\", selecione o estado.\n2. Selecione a cidade. A lista mostra as cidades do estado escolhido.\n3. Selecione o bairro. A lista mostra os bairros da cidade escolhida.\n4. Digite o CEP, o endereço e o número do imóvel.\nRegras e validações\nEstado, cidade e bairro são obrigatórios.\nO bairro precisa pertencer à cidade selecionada.\nO estado sempre acompanha a cidade escolhida ao salvar.\nO CEP aceita até 10 caracteres, o endereço até 255 e o número até 20.\nRequisitos\nSe a cidade ou o bairro não aparecerem na lista, o administrador precisa cadastrá-los em Cidades e Bairros.",
+     "questions": [
+      "Como informar a localização do imóvel?",
+      "Como selecionar estado, cidade e bairro do imóvel?",
+      "Por que o bairro não aparece na lista ao cadastrar o imóvel?",
+      "A cidade que preciso não aparece na lista, o que faço?",
+      "Onde coloco o CEP e o endereço do imóvel?",
+      "Posso escolher um bairro de outra cidade no imóvel?",
+      "Como o estado do imóvel é definido?",
+      "O endereço do imóvel é obrigatório?"
+     ],
+     "keywords": [
+      "localização",
+      "estado",
+      "cidade",
+      "bairro",
+      "CEP",
+      "endereço",
+      "número"
+     ],
+     "tags": [
+      "Imóveis",
+      "Localização",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Como informar os valores do imóvel",
+     "answer": "Os valores de venda, aluguel e encargos ficam em \"Negociação e valores\".\n1. Em \"Negociação e valores\", digite o valor de venda, se o imóvel for vendido.\n2. Digite o valor de aluguel, se o imóvel for alugado.\n3. Informe, se quiser, o valor por metro quadrado, o IPTU e o condomínio.\nRegras e validações\nTodos os valores são opcionais e não podem ser negativos.\nO sistema aceita o formato brasileiro, como 450.000,00 ou R$ 450.000,00.\nA vírgula e os centavos devem ser sempre digitados. Sem a vírgula, o ponto é entendido como separador decimal.\nBoas práticas\nO site mostra o valor de venda nos imóveis de venda e o valor de aluguel nos imóveis de aluguel e temporada.",
+     "questions": [
+      "Como informar os valores do imóvel?",
+      "Onde coloco o preço do imóvel?",
+      "Como digitar o valor de venda corretamente?",
+      "Posso digitar R$ 450.000,00 no campo de valor?",
+      "Por que o valor do imóvel ficou errado depois de salvar?",
+      "Onde informo o IPTU e o condomínio do imóvel?",
+      "Como informar o valor do aluguel?",
+      "O que é o campo valor por m²?",
+      "Qual valor aparece no site para imóvel de aluguel?"
+     ],
+     "keywords": [
+      "valores",
+      "preço",
+      "valor de venda",
+      "valor de aluguel",
+      "IPTU",
+      "condomínio",
+      "valor por m²",
+      "negociação"
+     ],
+     "tags": [
+      "Imóveis",
+      "Valores",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Como cadastrar um imóvel em condomínio",
+     "answer": "A seção Condomínio é usada quando o imóvel faz parte de um condomínio.\n1. Em \"Condomínio\", selecione o condomínio na lista. A opção \"Imóvel sem condomínio\" deixa o campo vazio.\n2. Informe o bloco ou a torre, por exemplo Torre A.\n3. Informe a unidade, por exemplo 301.\nRegras e validações\nA seção é opcional.\nO condomínio precisa ser da mesma cidade e do mesmo bairro escolhidos em \"Localização\".\nBloco e unidade aceitam até 80 caracteres cada.\nRequisitos\nSe o condomínio não aparecer, o administrador precisa cadastrá-lo antes em Condomínios.",
+     "questions": [
+      "Como cadastrar um imóvel em condomínio?",
+      "Onde informo o bloco e a unidade do imóvel?",
+      "O condomínio não aparece na lista do imóvel, o que faço?",
+      "Como vincular um apartamento a um condomínio?",
+      "Posso cadastrar imóvel sem condomínio?",
+      "Por que o condomínio não aceita o imóvel?",
+      "Onde coloco a torre e o número do apartamento?",
+      "O condomínio precisa ser do mesmo bairro do imóvel?"
+     ],
+     "keywords": [
+      "condomínio",
+      "bloco",
+      "torre",
+      "unidade",
+      "apartamento",
+      "vincular condomínio"
+     ],
+     "tags": [
+      "Imóveis",
+      "Condomínio",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Como preencher a descrição e os detalhes do imóvel",
+     "answer": "A descrição e os detalhes apresentam o imóvel aos interessados.\n1. Em \"Descrição do imóvel\", escreva os principais diferenciais do imóvel.\n2. Em \"Detalhes do imóvel\", informe a área total e a área construída em metros quadrados.\n3. Informe a quantidade de dormitórios, suítes, banheiros, lavabos, salas e vagas.\n4. Informe quantas pessoas o imóvel acomoda, se for relevante.\n5. Marque se o imóvel tem dependência e se aceita pet.\nRegras e validações\nTodos os campos desta seção são opcionais.\nÁreas e quantidades não podem ser negativas.",
+     "questions": [
+      "Como preencher a descrição e os detalhes do imóvel?",
+      "Onde informo a quantidade de dormitórios e suítes?",
+      "Onde coloco a área total e a área construída?",
+      "Como informar o número de vagas de garagem?",
+      "Onde marco que o imóvel aceita pet?",
+      "O que é o campo Acomoda?",
+      "Como escrever a descrição do imóvel?",
+      "Como informar que o imóvel tem dependência de empregada?"
+     ],
+     "keywords": [
+      "descrição",
+      "detalhes",
+      "dormitórios",
+      "suítes",
+      "banheiros",
+      "vagas",
+      "área total",
+      "área construída",
+      "aceita pet"
+     ],
+     "tags": [
+      "Imóveis",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Como marcar as características do imóvel",
+     "answer": "As características são itens que o imóvel possui, marcados em uma lista.\n1. Em \"Características do imóvel\", marque os itens presentes no imóvel.\n2. Desmarque os itens que o imóvel não possui.\nItens disponíveis: Acesso à Internet, Frente ao golfe, Alarme, Ar Condicionado, Churrasqueira Privativa, Duplex, Lava Louça, Lava Roupa, Micro-Ondas, Mobiliado, Piscina Privativa, Quadra de Areia, Terraço, Varanda, Vista para o Mar, Salão de Jogos, Secadora, Ventilador de Teto, Sala de Estar, Sala de Jantar, Sala de TV, TV a cabo e Solarium.\nA seção é opcional e é possível salvar o imóvel sem nenhuma característica marcada.",
+     "questions": [
+      "Como marcar as características do imóvel?",
+      "Onde informo se o imóvel tem piscina ou churrasqueira?",
+      "Quais características posso marcar no imóvel?",
+      "Como indicar que o imóvel é mobiliado?",
+      "Onde marco ar condicionado e varanda?",
+      "Posso criar uma característica nova para o imóvel?",
+      "Como remover uma característica do imóvel?",
+      "A lista de características é obrigatória?"
+     ],
+     "keywords": [
+      "características",
+      "piscina",
+      "churrasqueira",
+      "mobiliado",
+      "ar condicionado",
+      "varanda",
+      "vista para o mar"
+     ],
+     "tags": [
+      "Imóveis",
+      "Características",
+      "Campos"
+     ]
+    },
+    {
+     "title": "Como colocar um imóvel em destaque",
+     "answer": "O destaque coloca o imóvel em evidência no site.\n1. Acesse Imóveis e clique em Editar no imóvel desejado.\n2. Em \"Dados principais\", altere \"Imóvel em destaque\" para Sim.\n3. Clique em Salvar alterações.\nBoas práticas\nImóveis em destaque aparecem antes dos demais nas listagens do site.\nO imóvel ativo em destaque mais recente também pode ganhar uma seção própria na página inicial, conforme o template do site.\nSomente imóveis com status Ativo aparecem no site, com ou sem destaque.\nO sistema não limita a quantidade de imóveis em destaque.\nAo duplicar um imóvel, a cópia começa sem destaque.",
+     "questions": [
+      "Como colocar um imóvel em destaque?",
+      "Onde marco o imóvel como destaque?",
+      "Como fazer um imóvel aparecer primeiro no site?",
+      "O que acontece quando marco o imóvel em destaque?",
+      "Como tirar o destaque de um imóvel?",
+      "Quantos imóveis posso deixar em destaque?",
+      "Por que o imóvel em destaque não aparece na página inicial?"
+     ],
+     "keywords": [
+      "destaque",
+      "imóvel em destaque",
+      "página inicial",
+      "site",
+      "listagem"
+     ],
+     "tags": [
+      "Imóveis",
+      "Site",
+      "Destaque"
+     ]
+    },
+    {
+     "title": "Como funciona a referência do imóvel",
+     "answer": "A referência é o código que identifica cada imóvel no sistema.\nEla é gerada automaticamente ao cadastrar o imóvel e não é digitada.\nO formato é formado pelas duas primeiras letras do tipo, em maiúsculas e sem acento, e um número sequencial de três dígitos.\nExemplos: AP001 para o primeiro Apartamento, CA001 para a primeira Casa e TE001 para o primeiro Terreno.\nCada prefixo tem a sua própria sequência.\nA referência não muda ao editar o imóvel e é gerada novamente ao duplicar.\nA busca da listagem de imóveis encontra o imóvel pela referência.",
+     "questions": [
+      "Como funciona a referência do imóvel?",
+      "O que é a referência do imóvel?",
+      "Como o sistema gera o código do imóvel?",
+      "Posso escolher a referência do imóvel?",
+      "Por que a referência começa com AP ou CA?",
+      "Como procurar um imóvel pela referência?",
+      "A referência muda se eu editar o imóvel?",
+      "Onde vejo a referência do imóvel?"
+     ],
+     "keywords": [
+      "referência",
+      "código do imóvel",
+      "AP001",
+      "sequencial",
+      "identificação"
+     ],
+     "tags": [
+      "Imóveis",
+      "Referência"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fotos e vídeo",
+   "articles": [
+    {
+     "title": "Como adicionar fotos ao imóvel",
+     "answer": "As fotos podem ser enviadas no cadastro do imóvel ou depois, na edição.\n1. Em \"Imagens do imóvel\", clique em Enviar fotografias.\n2. Selecione uma ou várias imagens de uma só vez.\n3. Confira as miniaturas que aparecem antes do envio.\n4. Clique em Cadastrar imóvel, ou em Salvar alterações se o imóvel já existir.\nRegras e validações\nSão aceitos os formatos JPG, JPEG, PNG e WEBP.\nCada foto pode ter até 5 MB.\nO sistema não define limite de quantidade de fotos por imóvel.\nTodas as fotos são convertidas para WEBP e reduzidas para ocupar menos espaço.\nBoas práticas\nA primeira foto cadastrada é a que aparece como principal nas listagens.\nNa edição, as novas fotos ficam em \"Adicionar novas imagens\".",
+     "questions": [
+      "Como adicionar fotos ao imóvel?",
+      "Onde envio as fotografias do imóvel?",
+      "Qual o tamanho máximo das fotos do imóvel?",
+      "Quais formatos de imagem o sistema aceita?",
+      "Posso enviar várias fotos de uma vez?",
+      "Como incluir mais fotos em um imóvel já cadastrado?",
+      "Qual a quantidade máxima de fotos por imóvel?",
+      "Como subir imagens do imóvel?"
+     ],
+     "keywords": [
+      "fotos",
+      "imagens",
+      "fotografias",
+      "enviar fotos",
+      "galeria",
+      "JPG",
+      "PNG",
+      "WEBP",
+      "5 MB"
+     ],
+     "tags": [
+      "Imóveis",
+      "Fotos",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Como excluir uma foto do imóvel",
+     "answer": "A exclusão de fotos é feita na edição do imóvel.\n1. Acesse Imóveis e clique em Editar no imóvel desejado.\n2. Em \"Galeria de imagens\", localize a foto.\n3. Clique em Excluir imagem na foto escolhida.\n4. Confirme a mensagem \"Tem certeza que deseja excluir esta imagem permanentemente?\".\nObservações\nA foto é removida na hora, sem precisar salvar o imóvel.\nA exclusão é permanente e apaga também a miniatura da foto.\nPermissões e requisitos\nSomente o administrador pode excluir fotos.",
+     "questions": [
+      "Como excluir uma foto do imóvel?",
+      "Como apagar uma imagem do imóvel?",
+      "Como remover uma foto errada do imóvel?",
+      "Onde fica o botão Excluir imagem?",
+      "Posso recuperar uma foto que excluí?",
+      "O corretor pode apagar fotos do imóvel?",
+      "Como trocar uma foto do imóvel?"
+     ],
+     "keywords": [
+      "excluir foto",
+      "remover imagem",
+      "galeria de imagens",
+      "apagar foto"
+     ],
+     "tags": [
+      "Imóveis",
+      "Fotos",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Como adicionar o vídeo do imóvel",
+     "answer": "O vídeo de apresentação é informado por meio de um endereço público.\n1. Em \"Vídeo do imóvel\", clique em URL do vídeo.\n2. Cole o endereço público do vídeo, por exemplo um link do YouTube.\n3. Salve o imóvel.\nRegras e validações\nO campo é opcional.\nO endereço precisa ser uma URL válida, começando com https://, e ter até 255 caracteres.",
+     "questions": [
+      "Como adicionar o vídeo do imóvel?",
+      "Onde coloco o link do vídeo do imóvel?",
+      "Posso colocar um vídeo do YouTube no imóvel?",
+      "Por que o sistema não aceita o link do vídeo?",
+      "Como enviar um vídeo de apresentação do imóvel?",
+      "Qual o formato da URL do vídeo?"
+     ],
+     "keywords": [
+      "vídeo",
+      "URL do vídeo",
+      "YouTube",
+      "link do vídeo",
+      "apresentação"
+     ],
+     "tags": [
+      "Imóveis",
+      "Vídeo",
+      "Campos"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Consulta e manutenção",
+   "articles": [
+    {
+     "title": "Como consultar a lista de imóveis",
+     "answer": "A lista de imóveis permite buscar e filtrar os imóveis cadastrados.\n1. No menu lateral, acesse Imóveis.\n2. Para buscar, digite no campo uma referência, título, tipo, cidade ou bairro e clique em Filtrar.\n3. Para filtrar por finalidade, escolha Venda, Aluguel ou Temporada na lista \"Toda finalidade\".\n4. Para filtrar por status, clique em Ativos, Inativos, Suspensos ou Cancelados. O número ao lado mostra quantos imóveis há em cada status.\n5. Para voltar à lista completa, clique em Limpar filtros.\nObservações\nA lista mostra 15 imóveis por página e informa o intervalo exibido, como \"Mostrando 1–15\".\nCada imóvel mostra título, referência, tipo, bairro, cidade e status.\nPermissões e requisitos\nO corretor vê somente os imóveis vinculados a ele. O administrador vê todos.",
+     "questions": [
+      "Como consultar a lista de imóveis?",
+      "Como buscar um imóvel pela referência?",
+      "Como filtrar imóveis por status?",
+      "Como ver somente os imóveis para aluguel?",
+      "Onde vejo todos os imóveis cadastrados?",
+      "Como pesquisar um imóvel por bairro ou cidade?",
+      "Como limpar os filtros da lista de imóveis?",
+      "Quantos imóveis aparecem por página?",
+      "Como ver quantos imóveis estão ativos?"
+     ],
+     "keywords": [
+      "lista de imóveis",
+      "buscar imóvel",
+      "filtrar",
+      "pesquisar",
+      "listagem",
+      "status",
+      "finalidade",
+      "paginação"
+     ],
+     "tags": [
+      "Imóveis",
+      "Consulta",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Como visualizar os detalhes de um imóvel",
+     "answer": "A tela Visualizar imóvel mostra os dados completos do imóvel, somente para leitura.\n1. No menu lateral, acesse Imóveis.\n2. Localize o imóvel e clique em Visualizar, ou no título do imóvel.\n3. Consulte as informações do cadastro, a descrição, os valores de venda e locação e as imagens.\n4. Clique em Voltar aos imóveis para retornar à lista.\nPermissões e requisitos\nO corretor visualiza somente os imóveis vinculados a ele.\nO botão Editar imóvel aparece apenas para o administrador.",
+     "questions": [
+      "Como visualizar os detalhes de um imóvel?",
+      "Como abrir um imóvel para ver todas as informações?",
+      "Onde vejo os valores e as fotos do imóvel?",
+      "O corretor pode editar um imóvel ou só visualizar?",
+      "Como ver a descrição completa do imóvel?",
+      "O que é a tela Visualizar imóvel?"
+     ],
+     "keywords": [
+      "visualizar imóvel",
+      "detalhes do imóvel",
+      "somente leitura",
+      "ver imóvel"
+     ],
+     "tags": [
+      "Imóveis",
+      "Consulta",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Como editar um imóvel",
+     "answer": "A edição altera os dados, as fotos e as características de um imóvel já cadastrado.\n1. No menu lateral, acesse Imóveis.\n2. Localize o imóvel e clique em Editar.\n3. Altere os campos desejados nas seções da tela.\n4. Para incluir fotos, use \"Adicionar novas imagens\" e, para tirar uma foto, use Excluir imagem em \"Galeria de imagens\".\n5. Revise as informações e clique em Salvar alterações.\nRegras e validações\nAs regras de preenchimento são as mesmas do cadastro, incluindo bairro da cidade escolhida e condomínio do mesmo bairro.\nA referência do imóvel não muda ao editar.\nPermissões e requisitos\nSomente o administrador edita imóveis. O corretor apenas visualiza.",
+     "questions": [
+      "Como editar um imóvel?",
+      "Como alterar os dados de um imóvel já cadastrado?",
+      "Como atualizar o preço do imóvel?",
+      "Como mudar o status do imóvel para inativo?",
+      "Onde fica o botão Editar do imóvel?",
+      "Como corrigir um erro no cadastro do imóvel?",
+      "Como trocar o corretor responsável pelo imóvel?",
+      "Como mudar o proprietário de um imóvel?"
+     ],
+     "keywords": [
+      "editar imóvel",
+      "alterar imóvel",
+      "atualizar imóvel",
+      "salvar alterações",
+      "modificar cadastro"
+     ],
+     "tags": [
+      "Imóveis",
+      "Edição",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Como duplicar um imóvel",
+     "answer": "A duplicação (Clonar) cria um novo cadastro a partir de um imóvel existente.\n1. No menu lateral, acesse Imóveis.\n2. Localize o imóvel e clique em Clonar.\n3. Revise os dados que vieram preenchidos no formulário de novo imóvel.\n4. Ajuste o que for diferente, como título, unidade e valores.\n5. Clique em Cadastrar imóvel.\nObservações\nVêm copiados: proprietário, corretor, tipo, título, finalidade, situação, padrão, localização, condomínio, bloco, unidade, valores, descrição, áreas, quantidades, características e vídeo.\nA cópia começa com o status Inativo e sem destaque.\nA referência é gerada novamente e as imagens do imóvel original não são copiadas.\nPermissões e requisitos\nSomente o administrador pode duplicar imóveis.",
+     "questions": [
+      "Como duplicar um imóvel?",
+      "Como clonar um imóvel?",
+      "Como fazer uma cópia de um imóvel já cadastrado?",
+      "Como cadastrar um imóvel parecido com outro sem digitar tudo de novo?",
+      "O que é copiado quando clono um imóvel?",
+      "As fotos são copiadas ao duplicar o imóvel?",
+      "Por que a cópia do imóvel fica inativa?",
+      "Onde fica o botão Clonar?",
+      "Como repetir o cadastro de unidades de um mesmo condomínio?"
+     ],
+     "keywords": [
+      "duplicar imóvel",
+      "clonar imóvel",
+      "cópia",
+      "copiar cadastro",
+      "reaproveitar dados"
+     ],
+     "tags": [
+      "Imóveis",
+      "Duplicar",
+      "Passo a passo"
+     ]
+    },
+    {
+     "title": "Como excluir um imóvel",
+     "answer": "A exclusão remove o imóvel e as fotos dele de forma permanente.\n1. No menu lateral, acesse Imóveis.\n2. Localize o imóvel e clique em Excluir.\n3. Leia a confirmação, que informa que o imóvel e suas fotos serão excluídos.\n4. Confirme a exclusão.\nObservações\nDepois da confirmação aparece a mensagem \"Imóvel excluído com sucesso!\".\nA exclusão é permanente e apaga também os arquivos das fotos.\nPara apenas ocultar o imóvel do site, o status Inativo é a alternativa à exclusão.\nPermissões e requisitos\nSomente o administrador pode excluir imóveis.",
+     "questions": [
+      "Como excluir um imóvel?",
+      "Como apagar um imóvel do sistema?",
+      "Como remover um imóvel cadastrado?",
+      "Posso recuperar um imóvel que excluí?",
+      "O que acontece com as fotos quando excluo o imóvel?",
+      "Como tirar o imóvel do ar sem apagar o cadastro?",
+      "Por que não consigo excluir o imóvel?",
+      "O corretor pode excluir imóveis?"
+     ],
+     "keywords": [
+      "excluir imóvel",
+      "apagar imóvel",
+      "remover imóvel",
+      "exclusão permanente"
+     ],
+     "tags": [
+      "Imóveis",
+      "Exclusão",
+      "Passo a passo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Permissões e solução de problemas",
+   "articles": [
+    {
+     "title": "Quem pode cadastrar, editar e excluir imóveis",
+     "answer": "No módulo Imóveis, as permissões dependem do perfil do usuário.\nAdministrador: cadastra, edita, duplica e exclui imóveis e fotos, e vê todos os imóveis.\nCorretor: consulta a lista e visualiza os imóveis vinculados a ele, sem alterar nada.\nO corretor que trabalha sozinho é o administrador da própria conta e tem todas as permissões.\nPara o módulo aparecer no menu, o plano contratado precisa incluir Imóveis.\nTentativas de cadastrar, editar ou excluir sem permissão exibem a mensagem \"Você não tem permissão\".",
+     "questions": [
+      "Quem pode cadastrar imóveis?",
+      "Quem pode editar imóveis?",
+      "Quem pode excluir imóveis?",
+      "O corretor pode cadastrar imóveis?",
+      "O corretor consegue alterar dados de imóvel?",
+      "Qual perfil tem permissão para mexer em imóveis?",
+      "O que o corretor pode fazer no módulo Imóveis?",
+      "Por que não aparece o botão Novo imóvel para mim?",
+      "Corretor autônomo tem acesso total aos imóveis?"
+     ],
+     "keywords": [
+      "permissões",
+      "administrador",
+      "corretor",
+      "perfil",
+      "acesso a imóveis",
+      "plano"
+     ],
+     "tags": [
+      "Imóveis",
+      "Permissões"
+     ]
+    },
+    {
+     "title": "Por que o corretor só vê alguns imóveis",
+     "answer": "O corretor enxerga somente os imóveis em que ele é o corretor responsável.\nO vínculo é definido no campo Corretor responsável, na seção \"Responsáveis pelo imóvel\".\nPara um imóvel aparecer para um corretor, o administrador precisa abrir o imóvel em Editar, escolher esse corretor como responsável e clicar em Salvar alterações.\nA lista, a busca e os contadores de status do corretor consideram apenas os imóveis dele.\nO administrador sempre vê todos os imóveis.",
+     "questions": [
+      "Por que o corretor só vê alguns imóveis?",
+      "Por que não encontro um imóvel na minha lista de corretor?",
+      "Como fazer um imóvel aparecer para um corretor?",
+      "Como vincular um imóvel a um corretor?",
+      "O corretor vê os imóveis de outros corretores?",
+      "Por que a lista de imóveis do corretor está vazia?",
+      "O que é o corretor responsável pelo imóvel?"
+     ],
+     "keywords": [
+      "corretor responsável",
+      "vínculo",
+      "imóveis do corretor",
+      "lista vazia",
+      "visibilidade"
+     ],
+     "tags": [
+      "Imóveis",
+      "Permissões",
+      "Solução de problemas"
+     ]
+    },
+    {
+     "title": "Por que meu imóvel não aparece no site",
+     "answer": "O site publica somente imóveis com o status Ativo.\n1. Acesse Imóveis e clique em Editar no imóvel.\n2. Em \"Dados principais\", confira se o status é Ativo.\n3. Em \"Negociação e valores\", confira se o valor da finalidade está preenchido: venda usa o valor de venda; aluguel e temporada usam o valor de aluguel.\n4. Clique em Salvar alterações.\nObservações\nImóveis Inativos, Suspensos ou Cancelados continuam cadastrados, mas não são exibidos no site nem enviados aos portais.\nA cópia de um imóvel duplicado começa Inativa e precisa ser ativada.\nO site também depende do módulo Site habilitado no plano.",
+     "questions": [
+      "Por que meu imóvel não aparece no site?",
+      "Por que o imóvel não está publicado?",
+      "Como publicar um imóvel no site?",
+      "O imóvel foi cadastrado, mas não aparece para os clientes. O que fazer?",
+      "Como fazer o imóvel aparecer no site?",
+      "Por que o imóvel duplicado não aparece no site?",
+      "Por que o imóvel não aparece nos portais imobiliários?",
+      "Como ativar um imóvel?"
+     ],
+     "keywords": [
+      "publicar",
+      "site",
+      "imóvel não aparece",
+      "ativar imóvel",
+      "portais",
+      "visível"
+     ],
+     "tags": [
+      "Imóveis",
+      "Site",
+      "Solução de problemas"
+     ]
+    },
+    {
+     "title": "Por que não consigo salvar o imóvel",
+     "answer": "Quando o imóvel não é salvo, o sistema mostra o motivo no campo com problema.\n1. Confira se todos os campos obrigatórios estão preenchidos: proprietário, corretor, tipo, título, status, finalidade, situação, estado, cidade e bairro.\n2. Confira se o bairro pertence à cidade escolhida e se o condomínio é do mesmo bairro.\n3. Confira se valores, áreas e quantidades não são negativos e se os valores usam vírgula nos centavos.\n4. Confira se o link do vídeo começa com https://.\n5. Confira se as fotos são JPG, JPEG, PNG ou WEBP de até 5 MB.\nObservações\nA mensagem \"Não foi possível salvar o imóvel\" indica um erro inesperado do sistema.\nEm caso de erro inesperado, o suporte deve ser acionado depois de uma nova tentativa.\nOs dados digitados são mantidos na tela depois de um erro.\nPermissões e requisitos\nSomente o administrador salva imóveis. O corretor vê a mensagem de falta de permissão.",
+     "questions": [
+      "Por que não consigo salvar o imóvel?",
+      "O imóvel não salva, o que pode ser?",
+      "Apareceu o erro Não foi possível salvar o imóvel. O que fazer?",
+      "Por que o sistema não deixa cadastrar o imóvel?",
+      "Quais erros podem aparecer ao cadastrar um imóvel?",
+      "O formulário do imóvel volta com erro, como resolver?",
+      "Por que o bairro dá erro ao salvar o imóvel?",
+      "O cadastro do imóvel trava no final, o que fazer?"
+     ],
+     "keywords": [
+      "erro ao salvar",
+      "não consigo salvar",
+      "validação",
+      "campos obrigatórios",
+      "erro no cadastro"
+     ],
+     "tags": [
+      "Imóveis",
+      "Solução de problemas"
+     ]
+    },
+    {
+     "title": "Por que minhas fotos não aparecem ou foram recusadas",
+     "answer": "As fotos passam por uma validação e por uma conversão antes de aparecerem no imóvel.\n1. Confira se o arquivo é JPG, JPEG, PNG ou WEBP e se tem até 5 MB.\n2. Se o imóvel foi salvo, mas a foto não apareceu, abra o imóvel em Editar e veja a \"Galeria de imagens\".\n3. Se a foto não estiver na galeria, envie-a novamente em \"Adicionar novas imagens\" e clique em Salvar alterações.\n4. Se o problema continuar, tente outra imagem ou reduza o tamanho do arquivo.\nObservações\nArquivos fora desse padrão são recusados e o sistema mostra o erro no formulário.\nQuando uma foto não pode ser processada, o imóvel é salvo mesmo assim, sem essa foto.\nFotos enviadas são convertidas para WEBP, o que pode alterar o nome do arquivo.",
+     "questions": [
+      "Por que minhas fotos não aparecem no imóvel?",
+      "Por que a foto foi recusada ao enviar?",
+      "A foto não subiu, o que fazer?",
+      "O imóvel salvou, mas sem as fotos. Por quê?",
+      "Qual o motivo de a imagem do imóvel não carregar?",
+      "Por que o sistema recusa minha imagem?",
+      "Minha foto é muito grande, como enviar?",
+      "Como reenviar uma foto que não foi salva?"
+     ],
+     "keywords": [
+      "foto não aparece",
+      "imagem recusada",
+      "upload",
+      "erro de imagem",
+      "galeria vazia"
+     ],
+     "tags": [
+      "Imóveis",
+      "Fotos",
+      "Solução de problemas"
+     ]
+    }
+   ]
+  }
+ ]
+}

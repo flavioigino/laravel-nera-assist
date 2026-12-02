@@ -1,0 +1,433 @@
+{
+ "_comentario": "Perguntas reais de usuário que NÃO estão cadastradas nos artigos. Use nera:eval para medir generalização. Adicione aqui perguntas que o chat errou ou recusou.",
+ "cases": [
+  {
+   "title": "Como cadastrar um imóvel",
+   "queries": [
+    "quero colocar um imóvel novo no sistema",
+    "onde eu adiciono uma casa para vender",
+    "preciso registrar um apartamento"
+   ]
+  },
+  {
+   "title": "Como duplicar um imóvel",
+   "queries": [
+    "tem como fazer uma cópia de um imóvel que já cadastrei",
+    "como repetir um imóvel com os mesmos dados"
+   ]
+  },
+  {
+   "title": "Quem pode editar imóveis",
+   "queries": [
+    "o corretor consegue alterar dados de imóvel",
+    "qual perfil tem permissão para mexer em imóveis"
+   ]
+  },
+  {
+   "title": "Como cadastrar um usuário",
+   "queries": [
+    "como adiciono um funcionário novo no sistema",
+    "criar login para um corretor"
+   ]
+  },
+  {
+   "title": "Quem pode visualizar leads",
+   "queries": [
+    "o corretor vê os leads de todo mundo",
+    "quem tem acesso aos leads"
+   ]
+  },
+  {
+   "title": "Como cadastrar uma cidade",
+   "queries": [
+    "preciso adicionar uma cidade que não aparece na lista",
+    "onde registro uma cidade nova"
+   ]
+  },
+  {
+   "title": "Como cadastrar um bairro",
+   "queries": [
+    "como adiciono um bairro novo",
+    "o bairro não aparece na lista, como incluir"
+   ]
+  },
+  {
+   "title": "Como cadastrar um condomínio",
+   "queries": [
+    "como incluir um condomínio novo",
+    "onde registro um condomínio"
+   ]
+  },
+  {
+   "title": "Como cadastrar um proprietário",
+   "queries": [
+    "como registrar o dono do imóvel",
+    "adicionar proprietário novo"
+   ]
+  },
+  {
+   "title": "Como cadastrar uma pessoa",
+   "queries": [
+    "como adiciono uma pessoa no sistema",
+    "registrar uma pessoa nova"
+   ]
+  },
+  {
+   "title": "Como cadastrar um lead",
+   "queries": [
+    "como registrar um novo cliente interessado",
+    "adicionar um lead novo"
+   ]
+  },
+  {
+   "title": "Como mover um lead no Kanban",
+   "queries": [
+    "como arrastar o lead de uma coluna para outra",
+    "mudar a etapa do lead no funil"
+   ]
+  },
+  {
+   "title": "Como consultar a agenda de leads",
+   "queries": [
+    "onde vejo meus compromissos com leads",
+    "ver a agenda dos leads"
+   ]
+  },
+  {
+   "title": "Como registrar interação com lead",
+   "queries": [
+    "como anotar um contato feito com o lead",
+    "registrar uma ligação com o lead"
+   ]
+  },
+  {
+   "title": "Como converter um lead",
+   "queries": [
+    "como transformar um lead em cliente",
+    "converter lead em negócio"
+   ]
+  },
+  {
+   "title": "Como consultar relatório comercial",
+   "queries": [
+    "onde vejo o relatório de vendas",
+    "abrir o relatório do comercial"
+   ]
+  },
+  {
+   "title": "Como consultar documento de contrato",
+   "queries": [
+    "onde vejo o documento do contrato",
+    "abrir o contrato gerado"
+   ]
+  },
+  {
+   "title": "Como editar modelo de contrato",
+   "queries": [
+    "como mudar o modelo do contrato",
+    "alterar o texto do modelo de contrato"
+   ]
+  },
+  {
+   "title": "Como consultar configurações do sistema",
+   "queries": [
+    "onde ficam as configurações do sistema",
+    "ver as configurações gerais"
+   ]
+  },
+  {
+   "title": "Como consultar logs de acesso",
+   "queries": [
+    "como ver quem acessou o sistema",
+    "onde vejo o histórico de acessos"
+   ]
+  },
+  {
+   "title": "Como atualizar licença",
+   "queries": [
+    "como renovar a licença do sistema",
+    "atualizar a licença"
+   ]
+  },
+  {
+   "title": "Como editar meu perfil",
+   "queries": [
+    "como alterar meus dados pessoais",
+    "mudar as informações do meu perfil"
+   ]
+  },
+  {
+   "title": "Como gerar cobrança de locação",
+   "queries": [
+    "gerar cobrança do aluguel",
+    "como gerar a cobrança do inquilino"
+   ]
+  },
+  {
+   "title": "Como emitir cobrança de locação",
+   "queries": [
+    "emitir cobrança do aluguel",
+    "como emitir a cobrança do inquilino"
+   ]
+  },
+  {
+   "title": "Como registrar recebimento de locação",
+   "queries": [
+    "como dar baixa no pagamento do aluguel",
+    "registrar que o inquilino pagou"
+   ]
+  },
+  {
+   "title": "Como gerenciar despesas de locação",
+   "queries": [
+    "como controlar despesas do aluguel",
+    "onde lanço despesas da locação"
+   ]
+  },
+  {
+   "title": "Como gerenciar encargos de locação",
+   "queries": [
+    "como administrar encargos do aluguel",
+    "onde cadastro encargos da locação"
+   ]
+  },
+  {
+   "title": "Como consultar demonstrativo de repasse",
+   "queries": [
+    "onde vejo o extrato de repasse",
+    "ver demonstrativo do repasse ao proprietário"
+   ]
+  },
+  {
+   "title": "Como consultar saldos de contas",
+   "queries": [
+    "como ver o saldo das contas",
+    "onde consulto saldo das contas financeiras"
+   ]
+  },
+  {
+   "title": "Como gerenciar plano de contas",
+   "queries": [
+    "como mexer no plano de contas",
+    "onde edito o plano de contas"
+   ]
+  },
+  {
+   "title": "Como consultar lançamentos financeiros",
+   "queries": [
+    "onde vejo os lançamentos financeiros",
+    "consultar movimentações financeiras"
+   ]
+  },
+  {
+   "title": "Como consultar DRE",
+   "queries": [
+    "onde vejo o DRE",
+    "como ver o demonstrativo de resultado"
+   ]
+  },
+  {
+   "title": "Como importar extrato OFX",
+   "queries": [
+    "como importar o extrato do banco",
+    "importar arquivo OFX"
+   ]
+  },
+  {
+   "title": "Como conferir fechamento financeiro",
+   "queries": [
+    "como conferir o fechamento do mês",
+    "verificar o fechamento financeiro"
+   ]
+  },
+  {
+   "title": "Como consultar comissões",
+   "queries": [
+    "onde vejo as comissões dos corretores",
+    "como consultar minha comissão"
+   ]
+  },
+  {
+   "title": "Como consultar metas comerciais",
+   "queries": [
+    "onde vejo as metas dos corretores",
+    "consultar metas de vendas"
+   ]
+  },
+  {
+   "title": "Como consultar feed de portal imobiliário",
+   "queries": [
+    "como ver o feed do portal",
+    "onde fica o feed de integração com portais"
+   ]
+  },
+  {
+   "title": "Como configurar banner do site",
+   "queries": [
+    "como trocar o banner do site",
+    "configurar o banner da página inicial"
+   ]
+  },
+  {
+   "title": "Como alterar template do site",
+   "queries": [
+    "como mudar o visual do site",
+    "trocar o template do site"
+   ]
+  },
+  {
+   "title": "Como consultar gateways de pagamento",
+   "queries": [
+    "onde vejo os gateways de pagamento",
+    "consultar os gateways"
+   ]
+  },
+  {
+   "title": "Como adicionar cláusula ao modelo de contrato",
+   "queries": [
+    "como colocar uma cláusula nova no contrato",
+    "adicionar cláusula no modelo"
+   ]
+  },
+  {
+   "title": "Como remover cláusula do modelo de contrato",
+   "queries": [
+    "como apagar uma cláusula do modelo",
+    "tirar cláusula do contrato"
+   ]
+  },
+  {
+   "title": "Como desativar cláusula do modelo de contrato",
+   "queries": [
+    "como desligar uma cláusula do contrato",
+    "desativar uma cláusula temporariamente"
+   ]
+  },
+  {
+   "title": "Como ordenar cláusulas do modelo de contrato",
+   "queries": [
+    "como mudar a ordem das cláusulas",
+    "reordenar as cláusulas do contrato"
+   ]
+  },
+  {
+   "title": "Como utilizar campos automáticos no modelo de contrato",
+   "queries": [
+    "como usar variáveis automáticas no contrato",
+    "o que são os campos automáticos do contrato"
+   ]
+  },
+  {
+   "title": "Como editar introdução do modelo de contrato",
+   "queries": [
+    "como alterar a introdução do modelo",
+    "mudar o texto de introdução do contrato"
+   ]
+  },
+  {
+   "title": "Como editar encerramento do modelo de contrato",
+   "queries": [
+    "como alterar o encerramento do contrato",
+    "mudar o texto de encerramento do modelo"
+   ]
+  },
+  {
+   "title": "Como funciona a versão do modelo de contrato",
+   "queries": [
+    "o que significa a versão do modelo de contrato",
+    "quando a versão do modelo muda"
+   ]
+  },
+  {
+   "title": "Como inserir dados de corretor responsável no modelo de contrato",
+   "queries": [
+    "campos do corretor responsável no contrato"
+   ]
+  },
+  {
+   "title": "Como inserir dados de imóvel no modelo de contrato",
+   "queries": [
+    "quais variáveis do imóvel posso usar no modelo"
+   ]
+  },
+  {
+   "title": "Como inserir dados de vigência e locação no modelo de contrato",
+   "queries": [
+    "variáveis de vigência da locação no contrato"
+   ]
+  },
+  {
+   "title": "Como inserir dados de proprietário no modelo de contrato",
+   "queries": [
+    "quais variáveis do proprietário posso usar no contrato"
+   ]
+  },
+  {
+   "title": "Como inserir dados de vendedor no modelo de contrato",
+   "queries": [
+    "variáveis do vendedor para o contrato"
+   ]
+  },
+  {
+   "title": "Como inserir dados de comprador no modelo de contrato",
+   "queries": [
+    "variáveis do comprador no modelo de contrato"
+   ]
+  },
+  {
+   "title": "Como inserir dados de locador no modelo de contrato",
+   "queries": [
+    "campos do locador no modelo"
+   ]
+  },
+  {
+   "title": "Como inserir dados de locatário no modelo de contrato",
+   "queries": [
+    "campos do locatário no modelo de contrato"
+   ]
+  },
+  {
+   "title": "Como inserir dados de fiador no modelo de contrato",
+   "queries": [
+    "variáveis do fiador no contrato"
+   ]
+  },
+  {
+   "title": "Como editar um imóvel",
+   "queries": [
+    "como alterar dados de um imóvel",
+    "como atualizar as informações do imóvel"
+   ]
+  },
+  {
+   "title": "Como excluir um imóvel",
+   "queries": [
+    "como remover um imóvel do sistema",
+    "apagar um imóvel cadastrado"
+   ]
+  },
+  {
+   "title": "Como editar um usuário",
+   "queries": [
+    "como mudar os dados de um usuário",
+    "alterar o cadastro de um funcionário"
+   ]
+  },
+  {
+   "title": "Como excluir um usuário",
+   "queries": [
+    "como remover um usuário",
+    "não consigo apagar um usuário"
+   ]
+  }
+ ],
+ "negatives": [
+  "como emitir nota fiscal de serviço",
+  "como cadastrar um veículo",
+  "como integrar com o whatsapp",
+  "como cancelar minha assinatura",
+  "como exportar para o excel",
+  "como alterar minha senha de e-mail",
+  "como imprimir etiquetas de chaves"
+ ]
+}

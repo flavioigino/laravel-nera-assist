@@ -1,0 +1,197 @@
+{
+ "_comentario": "Paráfrases de usuário que NÃO estão cadastradas nos artigos. Cobre o módulo Imóveis (piloto da nova base). Acrescente perguntas reais do chat (nera:gaps --export).",
+ "cases": [
+  {
+   "title": "Como cadastrar um imóvel",
+   "queries": [
+    "quero colocar um imóvel novo no sistema",
+    "onde adiciono uma casa para vender",
+    "preciso registrar um apartamento"
+   ]
+  },
+  {
+   "title": "Qual a ordem para cadastrar um imóvel pela primeira vez",
+   "queries": [
+    "o que cadastro antes de colocar um imóvel",
+    "por onde começo a cadastrar meus imóveis"
+   ]
+  },
+  {
+   "title": "Como preencher os dados principais do imóvel",
+   "queries": [
+    "onde escolho o tipo e a finalidade do imóvel",
+    "como preencher o título do imóvel"
+   ]
+  },
+  {
+   "title": "Quais tipos de imóvel posso cadastrar",
+   "queries": [
+    "tem opção de cobertura no cadastro de imóveis",
+    "existe tipo sala comercial para cadastrar"
+   ]
+  },
+  {
+   "title": "Quais são os status do imóvel e o que cada um significa",
+   "queries": [
+    "o que quer dizer imóvel suspenso",
+    "diferença entre ativo e cancelado no imóvel"
+   ]
+  },
+  {
+   "title": "Quais são as finalidades, situações e padrões do imóvel",
+   "queries": [
+    "onde coloco que o imóvel está em construção",
+    "o que é padrão alto, médio e regular"
+   ]
+  },
+  {
+   "title": "Como informar a localização do imóvel",
+   "queries": [
+    "onde escolho o estado e a cidade do imóvel",
+    "onde digito o CEP do imóvel"
+   ]
+  },
+  {
+   "title": "Como informar os valores do imóvel",
+   "queries": [
+    "onde coloco o preço de venda",
+    "como digitar o valor do aluguel"
+   ]
+  },
+  {
+   "title": "Como cadastrar um imóvel em condomínio",
+   "queries": [
+    "como informar torre e apartamento do imóvel",
+    "imóvel dentro de condomínio, como cadastrar"
+   ]
+  },
+  {
+   "title": "Como preencher a descrição e os detalhes do imóvel",
+   "queries": [
+    "onde informo quantos quartos tem o imóvel",
+    "como colocar a metragem do imóvel"
+   ]
+  },
+  {
+   "title": "Como marcar as características do imóvel",
+   "queries": [
+    "como marcar que o imóvel tem piscina",
+    "onde ficam itens como varanda e churrasqueira"
+   ]
+  },
+  {
+   "title": "Como colocar um imóvel em destaque",
+   "queries": [
+    "como deixar o imóvel em destaque no site",
+    "como tirar o destaque de um imóvel"
+   ]
+  },
+  {
+   "title": "Como funciona a referência do imóvel",
+   "queries": [
+    "o que significa o código do imóvel",
+    "como é gerada a referência"
+   ]
+  },
+  {
+   "title": "Como adicionar fotos ao imóvel",
+   "queries": [
+    "como subir fotos do imóvel",
+    "onde envio imagens do imóvel"
+   ]
+  },
+  {
+   "title": "Como excluir uma foto do imóvel",
+   "queries": [
+    "como apagar uma foto do imóvel",
+    "tirar uma imagem da galeria do imóvel"
+   ]
+  },
+  {
+   "title": "Como adicionar o vídeo do imóvel",
+   "queries": [
+    "como colocar vídeo no imóvel",
+    "onde cola o link do youtube do imóvel"
+   ]
+  },
+  {
+   "title": "Como consultar a lista de imóveis",
+   "queries": [
+    "como buscar imóvel pela referência",
+    "como filtrar imóveis de aluguel"
+   ]
+  },
+  {
+   "title": "Como visualizar os detalhes de um imóvel",
+   "queries": [
+    "como abrir um imóvel para ver os dados completos",
+    "onde vejo as fotos e valores de um imóvel"
+   ]
+  },
+  {
+   "title": "Como editar um imóvel",
+   "queries": [
+    "como alterar o preço de um imóvel",
+    "como mudar o status do imóvel"
+   ]
+  },
+  {
+   "title": "Como duplicar um imóvel",
+   "queries": [
+    "como copiar um imóvel",
+    "como clonar um imóvel já cadastrado"
+   ]
+  },
+  {
+   "title": "Como excluir um imóvel",
+   "queries": [
+    "como apagar um imóvel",
+    "como remover imóvel do sistema"
+   ]
+  },
+  {
+   "title": "Quem pode cadastrar, editar e excluir imóveis",
+   "queries": [
+    "o corretor pode editar imóvel",
+    "quem tem permissão para excluir imóveis"
+   ]
+  },
+  {
+   "title": "Por que o corretor só vê alguns imóveis",
+   "queries": [
+    "por que não vejo todos os imóveis como corretor",
+    "como fazer aparecer um imóvel para o corretor"
+   ]
+  },
+  {
+   "title": "Por que meu imóvel não aparece no site",
+   "queries": [
+    "meu imóvel não aparece no site",
+    "como publicar o imóvel no site"
+   ]
+  },
+  {
+   "title": "Por que não consigo salvar o imóvel",
+   "queries": [
+    "o imóvel não salva",
+    "deu erro ao cadastrar imóvel"
+   ]
+  },
+  {
+   "title": "Por que minhas fotos não aparecem ou foram recusadas",
+   "queries": [
+    "minha foto não subiu",
+    "por que a imagem do imóvel foi recusada"
+   ]
+  }
+ ],
+ "negatives": [
+  "como emitir nota fiscal de serviço",
+  "como cadastrar um veículo",
+  "como integrar com o whatsapp",
+  "como cancelar minha assinatura",
+  "como exportar para o excel",
+  "como imprimir etiquetas de chaves",
+  "como alterar minha senha de e-mail"
+ ]
+}

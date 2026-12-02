@@ -1,0 +1,6 @@
+@extends('layouts.app')
+@section('title','Laboratório textual')
+@section('content')
+<form method="POST" action="{{ route('text-lab.process') }}">@csrf<label class="form-label">Produto</label><select class="form-select mb-3" name="product_id"><option value="">Global</option>@foreach($products as $product)<option value="{{ $product->id }}" @selected(old('product_id',$data['product_id']??null)==$product->id)>{{ $product->name }}</option>@endforeach</select><label class="form-label">Pergunta</label><textarea class="form-control mb-3" name="question" maxlength="1000" required>{{ old('question',$data['question']??'Como faço pra cadastar um imóvel novo?') }}</textarea><button class="btn btn-warning">Processar</button></form>
+@if($result!==null)<div class="card mt-3"><div class="card-body">@foreach(['normalized'=>'Normalização','expanded'=>'Abreviações','corrected'=>'Correções','canonical'=>'Sinônimos','removed'=>'Descartadas','terms'=>'Termos relevantes','intent'=>'Intenção','matches'=>'Candidatas','definitions'=>'Definições','known'=>'Vocabulário'] as $key=>$label)<h5>{{ $label }}</h5><pre class="text-wrap">{{ is_array($result[$key]) ? json_encode($result[$key],JSON_UNESCAPED_UNICODE|JSON_PRETTY_PRINT) : ($result[$key]??'Não identificada') }}</pre>@endforeach</div></div>@endif
+@endsection

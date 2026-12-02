@@ -1,0 +1,7 @@
+@extends('layouts.app')
+@section('title','Detalhes da conversa')
+@section('content')
+<section class="card border-0 shadow-sm p-3 p-lg-4 mb-3"><h2>{{ $message->name }}</h2><p>{{ $message->question }}</p><p style="white-space:pre-wrap">{{ $message->answer ?? 'Sem resposta' }}</p><p>{{ $message->status }}</p></section>
+@can('knowledge-articles.store') @if(in_array($message->status,['uncertain','unanswered']))<section class="card border-0 shadow-sm p-3 p-lg-4 mb-3"><h2>Criar conhecimento em rascunho</h2><p>Remova dados pessoais da pergunta antes de salvar.</p><form method="POST" action="{{ route('conversations.draft',$message->id) }}">@csrf<label>Categoria</label><select required name="category_id" class="form-select">@foreach($categories as $c)<option value="{{ $c->id }}">{{ $c->module }} — {{ $c->name }}</option>@endforeach</select><label>Título</label><input required maxlength="255" name="title" class="form-control" value="{{ old('title',Str::limit($message->question,255,'')) }}"><label>Resposta revisada</label><textarea required name="answer" class="form-control" rows="5">{{ old('answer') }}</textarea><button class="btn btn-warning mt-3">Criar rascunho</button></form></section>@endif @endcan
+<section class="card border-0 shadow-sm p-3 p-lg-4 mb-3"><h2>Mensagens da conversa</h2>@foreach($history as $m)<article class="border-bottom py-2"><small>{{ $m->created_at }} — {{ $m->status }}</small><p>{{ $m->question }}</p><p style="white-space:pre-wrap">{{ $m->answer }}</p></article>@endforeach{{ $history->links() }}</section>
+@endsection

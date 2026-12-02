@@ -1,0 +1,486 @@
+[
+  {
+    "module": "Imóveis",
+    "category": "Cadastro",
+    "title": "Como cadastrar um imóvel",
+    "answer": "Com perfil administrador, acesse Imóveis e clique em Novo imóvel. Informe proprietário, corretor responsável, tipo, título, status, finalidade, situação, estado, cidade e bairro da cidade selecionada. Complete os demais dados e salve.",
+    "source": "app/Http/Controllers/Admin/Cadastros/ImovelController.php; resources/views/admin/imoveis/index.blade.php",
+    "questions": [
+      "Como cadastrar um imóvel?",
+      "Cadastrar um imóvel",
+      "Como inserir um imóvel novo"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Imóveis",
+    "category": "Cadastro",
+    "title": "Como duplicar um imóvel",
+    "answer": "Como administrador, acesse Imóveis, localize o cadastro e clique em Clonar. O sistema abre Novo imóvel com os dados reaproveitados. A cópia começa inativa e sem destaque. Revise os campos e salve para criar o novo cadastro. As imagens não fazem parte dos dados copiados pelo método de clonagem.",
+    "source": "app/Http/Controllers/Admin/Cadastros/ImovelController.php:468-528; resources/views/admin/imoveis/index.blade.php",
+    "questions": [
+      "Como duplicar um imóvel?",
+      "Como clonar um imóvel",
+      "Como copiar um imóvel"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Imóveis",
+    "category": "Acesso",
+    "title": "Quem pode editar imóveis",
+    "answer": "Somente o administrador pode realizar operações de escrita em imóveis. Administradores e corretores podem acessar a listagem e a consulta, com o módulo Imóveis habilitado.",
+    "source": "routes/modulos/imoveis.php",
+    "questions": [
+      "Quem pode editar imóveis?",
+      "Corretor pode editar imóvel",
+      "Quem pode excluir imóveis"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Sistema",
+    "category": "Usuários",
+    "title": "Como cadastrar um usuário",
+    "answer": "Como administrador, acesse Usuários e clique em Novo usuário. Informe nome, e-mail e WhatsApp exclusivos, senha de pelo menos seis caracteres e perfil existente. Avatar e CRECI são opcionais. Salve o cadastro.",
+    "source": "app/Http/Controllers/Admin/Sistema/UserController.php:29-68; resources/views/admin/usuarios/index.blade.php",
+    "questions": [
+      "Como cadastrar um usuário?",
+      "Cadastrar um usuário",
+      "Como criar um novo usuário"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "CRM",
+    "category": "Acesso",
+    "title": "Quem pode visualizar leads",
+    "answer": "O administrador visualiza todos os leads; o corretor visualiza os leads atribuídos a ele. A atribuição de responsável e a exclusão são restritas ao administrador.",
+    "source": "routes/modulos/crm.php",
+    "questions": [
+      "Quem pode visualizar leads?",
+      "Corretor pode ver todos os leads",
+      "Quem pode atribuir leads"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Imóveis",
+    "category": "Localização",
+    "title": "Como cadastrar uma cidade",
+    "answer": "Em Cidades, clique em Nova cidade. O cadastro é exclusivo do administrador.",
+    "source": "routes/modulos/imoveis.php; resources/views/admin/cidades/index.blade.php",
+    "questions": [
+      "Como cadastrar uma cidade?",
+      "Cadastrar uma cidade"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Imóveis",
+    "category": "Localização",
+    "title": "Como cadastrar um bairro",
+    "answer": "Cadastre primeiro a cidade. Em Bairros, clique em Novo bairro e vincule o bairro à cidade. A operação é administrativa.",
+    "source": "routes/modulos/imoveis.php; resources/views/admin/bairros/index.blade.php",
+    "questions": [
+      "Como cadastrar um bairro?",
+      "Cadastrar um bairro"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Imóveis",
+    "category": "Localização",
+    "title": "Como cadastrar um condomínio",
+    "answer": "Em Condomínios, clique em Novo condomínio. A gestão de condomínios é exclusiva do administrador.",
+    "source": "routes/modulos/imoveis.php; resources/views/admin/condominios/index.blade.php",
+    "questions": [
+      "Como cadastrar um condomínio?",
+      "Cadastrar um condomínio"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Imóveis",
+    "category": "Proprietários",
+    "title": "Como cadastrar um proprietário",
+    "answer": "Em Proprietários, clique em Novo proprietário. Cadastre o proprietário antes de cadastrar o imóvel dele. A operação é administrativa.",
+    "source": "routes/modulos/imoveis.php; resources/views/admin/proprietarios/index.blade.php",
+    "questions": [
+      "Como cadastrar um proprietário?",
+      "Cadastrar um proprietário"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Pessoas",
+    "category": "Cadastro",
+    "title": "Como cadastrar uma pessoa",
+    "answer": "A área Pessoas oferece cadastro, consulta, edição e exclusão de pessoas para administrador e corretor, com o módulo Pessoas habilitado.",
+    "source": "routes/modulos/pessoas.php; resources/views/admin/pessoas/index.blade.php",
+    "questions": [
+      "Como cadastrar uma pessoa?",
+      "Cadastrar uma pessoa"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "CRM",
+    "category": "Leads",
+    "title": "Como cadastrar um lead",
+    "answer": "Em Gestão de leads, clique em Novo lead. Administradores e corretores podem cadastrar leads com o módulo CRM habilitado.",
+    "source": "routes/modulos/crm.php; resources/views/admin/leads/index.blade.php",
+    "questions": [
+      "Como cadastrar um lead?",
+      "Cadastrar um lead"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "CRM",
+    "category": "Leads",
+    "title": "Como mover um lead no Kanban",
+    "answer": "A área Kanban de leads permite mover leads entre etapas e alterar sua qualificação. O acesso é destinado a administrador e corretor, respeitando a visibilidade dos leads.",
+    "source": "routes/modulos/crm.php; resources/views/admin/leads/kanban.blade.php",
+    "questions": [
+      "Como mover um lead no Kanban?",
+      "Mover um lead no Kanban"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "CRM",
+    "category": "Agenda",
+    "title": "Como consultar a agenda de leads",
+    "answer": "A agenda de leads está disponível no CRM para administradores e corretores.",
+    "source": "routes/modulos/crm.php; resources/views/admin/leads/agenda.blade.php",
+    "questions": [
+      "Como consultar a agenda de leads?",
+      "Consultar a agenda de leads"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "CRM",
+    "category": "Leads",
+    "title": "Como registrar interação com lead",
+    "answer": "A consulta do lead oferece registro de interações, conclusão e cancelamento de interações.",
+    "source": "routes/modulos/crm.php; resources/views/admin/leads/show.blade.php",
+    "questions": [
+      "Como registrar interação com lead?",
+      "Registrar interação com lead"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "CRM",
+    "category": "Leads",
+    "title": "Como converter um lead",
+    "answer": "O CRM oferece busca de pessoa, vinculação de pessoa e conversão do lead. Use o cadastro do lead para essas operações.",
+    "source": "routes/modulos/crm.php; resources/views/admin/leads/_conversao.blade.php",
+    "questions": [
+      "Como converter um lead?",
+      "Converter um lead"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "CRM",
+    "category": "Relatórios",
+    "title": "Como consultar relatório comercial",
+    "answer": "O relatório comercial possui consulta e exportação. Exige CRM e o módulo Relatórios, com perfil administrador ou corretor.",
+    "source": "routes/modulos/crm.php; resources/views/admin/relatorios/comerciais.blade.php",
+    "questions": [
+      "Como consultar relatório comercial?",
+      "Consultar relatório comercial"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Contratos",
+    "category": "Documentos",
+    "title": "Como consultar documento de contrato",
+    "answer": "A área Contratos oferece consulta do documento, impressão e PDF para administrador e corretor com o módulo Contratos habilitado.",
+    "source": "routes/modulos/contratos.php; resources/views/admin/contratos/show.blade.php",
+    "questions": [
+      "Como consultar documento de contrato?",
+      "Consultar documento de contrato"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Contratos",
+    "category": "Modelos",
+    "title": "Como editar modelo de contrato",
+    "answer": "A área de modelos de contrato permite listar e editar modelos. O acesso é exclusivo do administrador.",
+    "source": "routes/modulos/contratos.php; resources/views/admin/contratos-modelos/index.blade.php",
+    "questions": [
+      "Como editar modelo de contrato?",
+      "Editar modelo de contrato"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Sistema",
+    "category": "Configurações",
+    "title": "Como consultar configurações do sistema",
+    "answer": "A área Configurações permite consultar e atualizar configurações com perfil administrador.",
+    "source": "routes/modulos/sistema.php; resources/views/admin/configuracoes/edit.blade.php",
+    "questions": [
+      "Como consultar configurações do sistema?",
+      "Consultar configurações do sistema"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Sistema",
+    "category": "Acessos",
+    "title": "Como consultar logs de acesso",
+    "answer": "A área Acessos disponibiliza a consulta de registros de login para o administrador.",
+    "source": "routes/modulos/sistema.php; resources/views/admin/acessos/index.blade.php",
+    "questions": [
+      "Como consultar logs de acesso?",
+      "Consultar logs de acesso"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Sistema",
+    "category": "Licença",
+    "title": "Como atualizar licença",
+    "answer": "A área Licença permite consultar e solicitar atualização da licença da instalação. O acesso é administrativo.",
+    "source": "routes/modulos/sistema.php; resources/views/admin/licenca/index.blade.php",
+    "questions": [
+      "Como atualizar licença?",
+      "Atualizar licença"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Sistema",
+    "category": "Perfil",
+    "title": "Como editar meu perfil",
+    "answer": "A área Meu perfil permite consultar e atualizar o próprio perfil para administrador e corretor.",
+    "source": "routes/modulos/sistema.php; resources/views/admin/perfil/edit.blade.php",
+    "questions": [
+      "Como editar meu perfil?",
+      "Editar meu perfil"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Locações",
+    "category": "Cobranças",
+    "title": "Como gerar cobrança de locação",
+    "answer": "A gestão de locações possui uma área de cobranças por locação, com geração e consulta de cobranças. Exige perfil administrador e módulo Locações.",
+    "source": "routes/modulos/locacoes.php; resources/views/admin/locacoes/cobrancas/index.blade.php",
+    "questions": [
+      "Como gerar cobrança de locação?",
+      "Gerar cobrança de locação"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Locações",
+    "category": "Cobranças",
+    "title": "Como emitir cobrança de locação",
+    "answer": "A área de detalhes da cobrança oferece emissão, ajustes e tratamento de encargos de atraso. A emissão é uma operação administrativa.",
+    "source": "routes/modulos/locacoes.php; resources/views/admin/locacoes/cobrancas/show.blade.php",
+    "questions": [
+      "Como emitir cobrança de locação?",
+      "Emitir cobrança de locação"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Locações",
+    "category": "Recebimentos",
+    "title": "Como registrar recebimento de locação",
+    "answer": "O recebimento é registrado na cobrança da locação. A área também oferece recibo do recebimento. A operação é administrativa.",
+    "source": "routes/modulos/locacoes.php; resources/views/admin/locacoes/cobrancas/_recebimentos.blade.php",
+    "questions": [
+      "Como registrar recebimento de locação?",
+      "Registrar recebimento de locação"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Locações",
+    "category": "Despesas",
+    "title": "Como gerenciar despesas de locação",
+    "answer": "A área Despesas da locação permite cadastrar despesas, marcar como paga e cancelar. Exige perfil administrador.",
+    "source": "routes/modulos/locacoes.php; resources/views/admin/locacoes/despesas/index.blade.php",
+    "questions": [
+      "Como gerenciar despesas de locação?",
+      "Gerenciar despesas de locação"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Locações",
+    "category": "Encargos",
+    "title": "Como gerenciar encargos de locação",
+    "answer": "A área Encargos permite cadastrar encargos e alternar seu estado. Exige perfil administrador.",
+    "source": "routes/modulos/locacoes.php; resources/views/admin/locacoes/encargos/index.blade.php",
+    "questions": [
+      "Como gerenciar encargos de locação?",
+      "Gerenciar encargos de locação"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Locações",
+    "category": "Repasses",
+    "title": "Como consultar demonstrativo de repasse",
+    "answer": "Na área de repasses da locação há consulta de demonstrativo e versão PDF. Exige perfil administrador.",
+    "source": "routes/modulos/locacoes.php; resources/views/admin/locacoes/repasses/show.blade.php",
+    "questions": [
+      "Como consultar demonstrativo de repasse?",
+      "Consultar demonstrativo de repasse"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Contas",
+    "title": "Como consultar saldos de contas",
+    "answer": "A área financeira oferece consulta de saldos de contas. Exige perfil administrador ou financeiro e módulo Financeiro.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/saldos-contas.blade.php",
+    "questions": [
+      "Como consultar saldos de contas?",
+      "Consultar saldos de contas"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Contas",
+    "title": "Como gerenciar plano de contas",
+    "answer": "O plano de contas permite consultar, criar e atualizar categorias financeiras. Exige perfil administrador ou financeiro.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/plano-contas.blade.php",
+    "questions": [
+      "Como gerenciar plano de contas?",
+      "Gerenciar plano de contas"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Lançamentos",
+    "title": "Como consultar lançamentos financeiros",
+    "answer": "A área Lançamentos permite listar, exportar e consultar histórico dos lançamentos. Exige perfil administrador ou financeiro.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/lancamentos.blade.php",
+    "questions": [
+      "Como consultar lançamentos financeiros?",
+      "Consultar lançamentos financeiros"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Relatórios",
+    "title": "Como consultar DRE",
+    "answer": "O Financeiro oferece consulta e exportação da DRE. Exige perfil administrador ou financeiro.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/dre.blade.php",
+    "questions": [
+      "Como consultar DRE?",
+      "Consultar DRE"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Conciliação",
+    "title": "Como importar extrato OFX",
+    "answer": "A conciliação financeira oferece importação de OFX em prévia e uma operação separada de confirmação. Revise a prévia antes de confirmar.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/ofx-previa.blade.php",
+    "questions": [
+      "Como importar extrato OFX?",
+      "Importar extrato OFX"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Fechamento",
+    "title": "Como conferir fechamento financeiro",
+    "answer": "O Financeiro oferece conferência de fechamento e uma operação separada para fechar o período.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/conferencia-fechamento.blade.php",
+    "questions": [
+      "Como conferir fechamento financeiro?",
+      "Conferir fechamento financeiro"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Comissões",
+    "title": "Como consultar comissões",
+    "answer": "A área Comissões permite consultar comissões, cadastrar regras, apurar e registrar pagamento. Exige também o módulo Comissões.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/comissoes.blade.php",
+    "questions": [
+      "Como consultar comissões?",
+      "Consultar comissões"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Financeiro",
+    "category": "Comissões",
+    "title": "Como consultar metas comerciais",
+    "answer": "A área Metas permite consultar e cadastrar metas. Exige Financeiro e Comissões.",
+    "source": "routes/modulos/financeiro.php; resources/views/admin/financeiro/metas.blade.php",
+    "questions": [
+      "Como consultar metas comerciais?",
+      "Consultar metas comerciais"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Portais",
+    "category": "Integrações",
+    "title": "Como consultar feed de portal imobiliário",
+    "answer": "Em Portais imobiliários, consulte suas integrações e copie a URL pública do feed correspondente. O sistema possui feeds VRSync, Chaves na Mão e Imovelweb. O acesso administrativo exige o módulo Portais.",
+    "source": "routes/modulos/portais.php; resources/views/admin/portais/index.blade.php",
+    "questions": [
+      "Como consultar feed de portal imobiliário?",
+      "Consultar feed de portal imobiliário"
+    ],
+    "status": "published"
+  },
+  {
+    "module": "Site",
+    "category": "Banner",
+    "title": "Como configurar banner do site",
+    "answer": "A área Configurar Banner permite consultar e atualizar o banner do site. Exige administrador e módulo Site.",
+    "source": "routes/modulos/site.php; resources/views/admin/banner/index.blade.php",
+    "questions": [
+      "Como configurar banner do site?",
+      "Configurar banner do site"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Site",
+    "category": "Templates",
+    "title": "Como alterar template do site",
+    "answer": "A biblioteca de templates permite ativar, restaurar e pré-visualizar templates, além de encerrar a prévia. Exige administrador e módulo Templates.",
+    "source": "routes/modulos/site.php; resources/views/admin/templates/index.blade.php",
+    "questions": [
+      "Como alterar template do site?",
+      "Alterar template do site"
+    ],
+    "status": "draft"
+  },
+  {
+    "module": "Gateways",
+    "category": "Configurações",
+    "title": "Como consultar gateways de pagamento",
+    "answer": "A área de configuração de gateways permite administrar Asaas, Mercado Pago e PagBank. Exige administrador e módulo Gateways.",
+    "source": "routes/gateways.php; resources/views/admin/gateways/index.blade.php",
+    "questions": [
+      "Como consultar gateways de pagamento?"
+    ],
+    "status": "published"
+  }
+]
